@@ -8,6 +8,10 @@ and HNSW approximate nearest-neighbor search, and Reciprocal Rank Fusion)
 are implemented in plain Python + NumPy and are fully unit-tested,
 including hand-calculated worked examples.
 
+## Project Demo
+
+<video src="https://github.com/NavnathVarade/rag-search-engine/raw/refs/heads/main/docs/video/Hybrid_RAG_Search_Engine_Demo.mp4" controls width="100%"></video>
+
 ## Measured results (BEIR, hashing embedder, CPU)
 
 | Dataset | BM25 + Porter nDCG@10 | BM25 Recall@100 | HNSW recall@10 vs exact |
