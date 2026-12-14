@@ -10,7 +10,9 @@ including hand-calculated worked examples.
 
 ## Project Demo
 
-<video src="https://github.com/NavnathVarade/rag-search-engine/raw/refs/heads/main/docs/video/Hybrid_RAG_Search_Engine_Demo.mp4" controls width="100%"></video>
+Watch the Hybrid RAG Search Engine in action:
+
+https://github.com/user-attachments/assets/aa466b7d-4193-4b44-9ef8-7a6e716e8dec
 
 ## Measured results (BEIR, hashing embedder, CPU)
 
