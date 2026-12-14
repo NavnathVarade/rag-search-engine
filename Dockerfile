@@ -19,9 +19,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends gcc libpq-dev &
 
 # Dependencies first (cached until pyproject.toml or uv.lock change), then the project itself.
 COPY pyproject.toml uv.lock README.md ./
-RUN uv sync --frozen --no-dev --no-install-project --no-editable
+# RUN uv sync --frozen --no-dev --no-install-project --no-editable
+RUN uv sync --frozen --no-dev --extra embeddings --no-install-project --no-editable
 COPY src ./src
-RUN uv sync --frozen --no-dev --no-editable
+# RUN uv sync --frozen --no-dev --no-editable
+RUN uv sync --frozen --no-dev --extra embeddings --no-editable
 
 FROM python:3.12-slim AS runtime
 
